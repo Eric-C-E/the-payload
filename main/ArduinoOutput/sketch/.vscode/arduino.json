@@ -1,0 +1,7 @@
+#line 1 "C:\\Users\\razaa\\OneDrive\\Documents\\projects\\capstone\\main\\main\\.vscode\\arduino.json"
+{
+    "board": "arduino:avr:uno",
+    "port": "COM34",
+    "output": "../ArduinoOutput",
+    "sketch": "main.ino"
+}
